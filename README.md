@@ -3,6 +3,11 @@
 An add-on for the MOMO app on Android. With it, MOMO can show Android Auto from your phone on the dashboard of an
 OMOWAY OMO-X. It does nothing on its own: it needs MOMO installed.
 
+![Android Auto on the OMO-X dashboard: music and navigation side by side](docs/momo-aa-dash.png)
+
+*Android Auto as MOMO sends it to the dashboard, with the scooter's own figures around it. What you see depends on
+your phone and apps.*
+
 ## What you need
 
 - The MOMO app, from Google Play (https://play.google.com/store/apps/details?id=com.garapendewe.momo), installed
