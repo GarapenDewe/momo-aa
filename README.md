@@ -5,7 +5,8 @@ OMOWAY OMO-X. It does nothing on its own: it needs MOMO installed.
 
 ## What you need
 
-- The MOMO app, installed and connected to the scooter.
+- The MOMO app, from Google Play (https://play.google.com/store/apps/details?id=com.garapendewe.momo), installed
+  and connected to the scooter.
 - Android Auto on the same phone, with its developer settings available.
 - Your own head-unit certificate and key. None is included with this add-on.
 - Android 8.0 or newer, on a phone with a touchscreen.
