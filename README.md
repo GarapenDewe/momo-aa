@@ -16,9 +16,6 @@ OMOWAY OMO-X. It does nothing on its own: it needs MOMO installed.
 2. Open it on the phone. Android asks you to allow installing from this source; allow it for this once.
 3. Open MOMO. An "Android Auto" tile appears on its home screen.
 
-MOMO accepts an add-on only when it is signed with the developer's certificate. An APK from anywhere else, or one
-that has been changed, is refused by MOMO.
-
 ## Set up
 
 1. In Android Auto's developer settings, start the head unit server.
