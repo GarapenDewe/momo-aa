@@ -8,6 +8,9 @@ OMOWAY OMO-X. It only works together with MOMO.
 *Android Auto as MOMO sends it to the dashboard, with the scooter's own figures around it. What you see depends on
 your phone and apps.*
 
+I made this because it is always nice to have an option. Starting navigation by voice is much more convenient than
+typing an address.
+
 ## What you need
 
 - The MOMO app, from Google Play (https://play.google.com/store/apps/details?id=com.garapendewe.momo), installed
@@ -32,7 +35,8 @@ Set everything up while parked.
 
 ## Notes
 
-- The handlebar's media buttons and the MOMO watch app can control Android Auto on the dash.
+- The dash has no touchscreen, so operating Android Auto on it is a challenge. The handlebar's media buttons and
+  the MOMO watch app are what you control it with.
 - The add-on has no accounts, ads or analytics. It only talks to Android Auto and MOMO on your phone, and sends
   nothing to me.
 - Keep your eyes on the road. Glance at the dashboard the way you would at the speedometer.
