@@ -1,7 +1,7 @@
 # MOMO-AA
 
 An add-on for the MOMO app on Android. With it, MOMO can show Android Auto from your phone on the dashboard of an
-OMOWAY OMO-X. It does nothing on its own: it needs MOMO installed.
+OMOWAY OMO-X. It only works together with MOMO.
 
 ![Android Auto on the OMO-X dashboard: music and navigation side by side](docs/momo-aa-dash.png)
 
@@ -19,7 +19,7 @@ your phone and apps.*
 ## Install
 
 1. Download the APK from the Releases page of this repository.
-2. Open it on the phone. Android asks you to allow installing from this source; allow it for this once.
+2. Open it on the phone. Android will ask whether to allow installing from this source. Allow it.
 3. Open MOMO. An "Android Auto" tile appears on its home screen.
 
 ## Set up
@@ -30,12 +30,12 @@ your phone and apps.*
 
 Set everything up while parked.
 
-## Good to know
+## Notes
 
 - The handlebar's media buttons and the MOMO watch app can control Android Auto on the dash.
-- No accounts, no advertising, no analytics. The add-on talks to Android Auto and to MOMO on your own phone, and
-  nothing is sent to the developer.
-- For your safety, look at the dashboard only when it does not take your attention from the road.
+- The add-on has no accounts, ads or analytics. It only talks to Android Auto and MOMO on your phone, and sends
+  nothing to me.
+- Keep your eyes on the road. Glance at the dashboard the way you would at the speedometer.
 
 ## Updates
 
