@@ -35,8 +35,8 @@ Set everything up while parked.
 
 ## Notes
 
-- The dash has no touchscreen, so operating Android Auto on it is a challenge. The handlebar's media buttons and
-  the MOMO watch app are what you control it with.
+- The dash has no touchscreen, so operating Android Auto on it is a challenge. The MOMO watch app is what you
+  control it with.
 - The add-on has no accounts, ads or analytics. It only talks to Android Auto and MOMO on your phone, and sends
   nothing to me.
 - Keep your eyes on the road. Glance at the dashboard the way you would at the speedometer.
